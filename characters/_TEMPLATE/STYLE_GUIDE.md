@@ -1,5 +1,10 @@
 # {{CHARACTER NAME}} — Master Character Style Guide
 
+> **Template status: LOCKED (2026-12-21).** This file is the master format
+> for every RAMJETT BUZZ MARINES character guide. Change its structure or
+> Series Constants only in a dedicated commit that updates every existing
+> guide to match.
+
 <!--
 HOW TO USE THIS TEMPLATE
 1. Copy the whole `characters/_TEMPLATE/` folder to `characters/<kebab-case-name>/`.

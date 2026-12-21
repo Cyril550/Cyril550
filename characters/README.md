@@ -16,7 +16,7 @@ get appended back into that character's `STYLE_GUIDE.md`.
 
 ## Master template
 
-[`_TEMPLATE/STYLE_GUIDE.md`](./_TEMPLATE/STYLE_GUIDE.md) is the locked master
+[`_TEMPLATE/STYLE_GUIDE.md`](./_TEMPLATE/STYLE_GUIDE.md) is the **LOCKED** (2026-12-21) master
 format for every character guide. It follows the section structure of the
 first locked guide ([Dimitri Pouletov](./dimitri-pouletov/STYLE_GUIDE.md)),
 adds the RAMJETT BUZZ MARINES series constants from the pitch bible, and adds
