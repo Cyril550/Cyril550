@@ -60,6 +60,9 @@ an individual guide that contradicts them.
     Youth-demographic / merch.
   - **In-story (comic + pilot):** cel-shaded anime/manga line art, cool
     steel-blue environments, navy academy uniforms (as on Pitch Bible pp.3–8).
+    This is the official character look for the cast (decided 2026-12-27).
+    Pixar-style renders of the Rookie/Veteran in the decks are reference
+    only, never a character reference image.
 - **Energy accents:** void blacks contrasted with magenta and yellow energy
   bursts. In hero/action shots the glowing chest emblem is a central light
   source.

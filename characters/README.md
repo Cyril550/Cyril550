@@ -82,5 +82,10 @@ be locked with the template.
 
 The pitch decks also show the "RM" hero mascot in the Neon Synth, Dynamic
 Action and Classic Defender directions, and an earlier Pixar-style take on
-the Rookie and Veteran. Those designs differ from the anime-style Kaito and
-Jax above, so decide which look is canonical before locking either character.
+the Rookie and Veteran.
+
+**Decision (2026-12-27, Cyril): the anime style is the official look for
+Kaito and Commander Jax.** Build their reference sheets and style guides from
+the anime-style art (Pitch Bible pp.3–8, PitchFF pp.2 and 4). The Pixar-style
+Rookie/Veteran art (Pitch Bible p.2, PitchFF p.3) is reference only: use it
+for mood or personality cues, never as a character reference image.
